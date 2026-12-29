@@ -1,24 +1,27 @@
-### Hi there 👋
+# Umutoni Justine
 
-My NAME IS **UMUTONI JUSTINE**
+**Data Engineering | Machine Learning | Computer Vision & NLP**
 
-I am a passionate student and aspiring Data/AI enthusiast
+I am an ICT graduate from Marwadi University who works with data from raw files to trained models. I am building my data engineering skills through the AmaliTech Data Engineering Apprenticeship, and I have hands-on experience with deep learning for medical images and text.
 
-## 🔹 About Me
-- Always eager to **solve real-world problems** with code.  
-- Love to make **complex concepts simple** and student-friendly.  
-- Curious about **AI, healthcare tech, and smart systems**.  
-- Enjoy working on **hands-on projects** more than just theory.
+## Featured projects
 
-## 🔹 Skills
-- **Languages & Tools:** Python, Keras, TensorFlow, Linux, SQL  
-- **AI & ML:** Machine Learning, Deep Learning (CNN, RNN, GAN), Data Analysis, GEN AI, IRNLP  
-- **Soft Skills:** Problem-solving, curiosity-driven learning, simplifying complex ideas  
+| Project | What it does |
+|---|---|
+| [Brain MRI tumor classification](https://github.com/U-justine/SSL-FOR-BRAIN-MRI-TUMOR-CLASSIFICATION-UNDER-LIMITED-ANNOTATION) | Compares five training methods in 105 experiments. Combining ImageNet and SimCLR pretraining raised accuracy from 47.6% to 59.1% with 10% of the labels |
+| [Veridi logistics audit](https://github.com/U-justine/VERIDI-LOGISTICS-AUDIT) | Analysis of delivery delays and order fulfilment, with a [dashboard](https://github.com/U-justine/VERIDI-LOGISTICS-DASHBOARD) |
+| [Vision scan app](https://github.com/U-justine/vision-scan-app) | Object detection web app with YOLOv8 and Streamlit |
 
-## 🔹 Connect with Me
-- Email: `umutonijustin1gmail.com`
-- Location: Kigali,RWANDA  
-- LinkedIn: [[linkedin.com/in/umutoni-justine)](https://www.linkedin.com/)  
-- GitHub: [github.com/U-justine](https://github.com/)
+## Skills
 
-*"I love turning ideas into experiments and learning something new every day."*  
+- **Data:** Python, SQL, data cleaning, data analysis, dashboards
+- **Machine learning:** PyTorch, TensorFlow, Keras, CNN, RNN, GAN, self-supervised learning
+- **AI applications:** computer vision, NLP, generative AI
+- **Tools:** Git, Linux, Streamlit, Kaggle
+
+## Contact
+
+- Email: [umutonijustine1@gmail.com](mailto:umutonijustine1@gmail.com)
+- LinkedIn: [linkedin.com/in/umutoni-justine-63a24a204](https://www.linkedin.com/in/umutoni-justine-63a24a204/)
+- Portfolio: [u-justine.github.io/My-portifolio](https://u-justine.github.io/My-portifolio/)
+- Location: Kigali, Rwanda
